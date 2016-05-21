@@ -14,13 +14,13 @@ The program is based on GLib, GStreamer and LibSoup frameworks to add support of
 
 ## Features
 
-Melo comes with many features by default:
+Melo comes with many features by default: _(Coming soon...)_
 * Most of file format supported: mp3, mp4, m4a, ogg, wav, wma, avi, mkv, ...
 * A huge range of audio codec supported: MP3, AAC, Vorbis, WMA, WAV, FLAC, ...
 * Many file network protocols: NFS, Samba, HTTP, FTP, ...
 * An enhanced library to manage all your local and remote files
 * Shoutcast and Icecast Webradio supported
-* Airtunes / Airplay supprted 
+* Airtunes / Airplay supprted
 
 These features can be increased through the integrated plugins manager.
 
