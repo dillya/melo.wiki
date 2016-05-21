@@ -1,4 +1,4 @@
-# Melo: you personal music hub
+# Melo: your personal music hub
 
 Melo is an embedded application to play music content from anywhere on any speaker.
 
