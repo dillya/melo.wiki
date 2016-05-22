@@ -1,0 +1,37 @@
+# Develop on Debian 8 (Jessie)
+
+Debian is a good candidate to get a working and stable environment to compile and develop on _Melo_.
+We recommend to use the latest stable version of Debian which is currently _Jessie_.
+
+## Install essential build tools
+
+In order to compile _Melo_, some essential tools are needed like _git_, _gcc_, _autotools_ and _pkg-config_.
+To install the essential tools on Debian, use the following command:
+
+```sh
+sudo apt-get install git build-essential automake pkg-config
+```
+
+## Install dependencies
+
+_Melo_ is designed upon several open source libraries which need to be installed before getting compilation successful. The main libraries are:
+* _GLib 2.0_ (version >= 2.40) for Object system and many utils,
+* _LibSoup 2.4_ for HTTP server and client support.
+
+```sh
+sudo apt-get install libglib2.0-dev libsoup2.4-dev
+```
+
+## Build _Melo_ on your system
+
+When your Debian system is ready for compilation, you can run the following commands:
+
+```sh
+git clone https://github.com/dillya/melo.git
+cd melo
+./autogen.sh
+./configure
+make
+```
+
+For more details, please refer to [Developer](https://github.com/dillya/melo/wiki/Developer) Wiki page.
