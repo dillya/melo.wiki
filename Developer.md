@@ -8,8 +8,10 @@ _Melo_ uses Autotools as build system. In order to generate the _configure_ and 
 
 When starting from a clean setup, you need to run the following basic steps in order to checkout and compile _Melo_:
 
-    git clone https://github.com/dillya/melo.git
-    cd melo
-    ./autogen.sh
-    ./configure
-    make
+```sh
+git clone https://github.com/dillya/melo.git
+cd melo
+./autogen.sh
+./configure
+make
+```
