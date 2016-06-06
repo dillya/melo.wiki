@@ -8,7 +8,7 @@ Melo is intended to create a music hub on any device running Linux, anywhere in 
 
 Melo is a plugin based software which offers possibility to any developer to create and add its personal plugin. An internal mixer will selects and aggregate all audio input stream to render the most accurate final stream to render on a local speaker or on any remote speakers through many protocols.
 
-For remote control, Melo follows JSON-RPC 2.0 specifications described at http://www.jsonrpc.org/specification, to be the most easy to interface with any control application. The RPC is accessible through HTTP (POST method).
+For remote control, Melo follows JSON-RPC 2.0 specifications described at http://www.jsonrpc.org/specification, to be the most easy to interface with any control application. The remote procedure call (RPC) is accessible through HTTP (POST method).
 
 The program is based on GLib, GStreamer and LibSoup frameworks to add support of many audio file format and codec, input and output stream (local and remote protocols like HTTP, Samba, ...) and a reliable HTTP Client/Server solution for remote control of Melo.
 
@@ -21,7 +21,7 @@ Melo comes with many features by default: _(Coming soon...)_
 * Many file network protocols: NFS, Samba, HTTP, FTP, ...
 * An enhanced library to manage all your local and remote files
 * Shoutcast and Icecast Webradio supported
-* Airtunes / Airplay supprted
+* Airtunes / Airplay supported
 
 These features can be increased through the integrated plugins manager.
 
