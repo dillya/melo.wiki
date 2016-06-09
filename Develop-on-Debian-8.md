@@ -16,10 +16,11 @@ sudo apt-get install git build-essential automake pkg-config
 
 _Melo_ is designed upon several open source libraries which need to be installed before getting compilation successful. The main libraries are:
 * _GLib 2.0_ (version >= 2.40) for Object system and many utils,
-* _LibSoup 2.4_ for HTTP server and client support.
+* _LibSoup 2.4_ for HTTP server and client support,
+* _JSON-glib_ (version >= 1.0.2) for JSON parser and generator (it used for JSON-RPC 2.0 support).
 
 ```sh
-sudo apt-get install libglib2.0-dev libsoup2.4-dev
+sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev
 ```
 
 ## Build _Melo_ on your system
