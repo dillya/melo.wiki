@@ -1,0 +1,20 @@
+# Melo JSON-RPC implementation
+
+This page intends to present basics mechanism to communicate with Melo through JSON-RPC and to present the available methods in Melo.
+
+## Protocol and transport layer
+
+Melo uses as Remote Procedure Call system based on the JSON-RPC 2.0 specification which can be found at the following address: http://www.jsonrpc.org/specification
+
+Currently, Melo supports only one transport layer for RPC requests: HTTP. Websocket or TCP should be added later. So, now, user can only use HTTP POST request to send requests or notifications.
+
+## Methods
+
+JSON-RPC are split in groups which correspond to a part of Melo: _module_, _player_, _browser_, _playlist_, _config_, ...
+We use groups to be more flexible on method name because we could have a _get_list_ method for group **module** and for group **player**.
+
+### Module
+
+Group name for _Module_ is **module.**, which means all methods will have the following format: **module.**_METHOD_.
+The following methods are available:
+* **.get_list**: to get a list of registered modules. A simple array of string (containing module ID) is returned,
