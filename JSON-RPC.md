@@ -17,4 +17,21 @@ We use groups to be more flexible on method name because we could have a _get_li
 
 Group name for _Module_ is **module.**, which means all methods will have the following format: **module.**_METHOD_.
 The following methods are available:
-* **.get_list**: to get a list of registered modules. A simple array of string (containing module ID) is returned,
+* **.get_list**: to get a list of registered modules. An array of objects is returned, containing module ID and details (see module.get_info for more details),
+* **.get_info**: to get details of a module (name, description, ...),
+* **.get_browser_list**: to get a list of attached browsers to a module. An array of objects is returned, containing ID and details (see browser.get_info for more details), 
+* **.get_player_list**: to get a list of attached players to a module. An array of strings is returned, containing ID.
+
+### Browser
+
+Group name for _Browser_ is **browser.**, which means all methods will have the following format: **browser.**_METHOD_.
+The following methods are available:
+* **.get_info**:
+* **.get_list**:
+* **.remove**:
+
+### Player
+
+Group name for _Player_ is **player.**, which means all methods will have the following format: **player.**_METHOD_.
+The following methods are available:
+* **.get_status**:
