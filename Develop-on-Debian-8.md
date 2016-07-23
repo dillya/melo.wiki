@@ -19,10 +19,11 @@ _Melo_ is designed upon several open source libraries which need to be installed
 * _LibSoup 2.4_ for HTTP server and client support,
 * _JSON-glib_ (version >= 1.0.2) for JSON parser and generator (it used for JSON-RPC 2.0 support),
 * _Gstreamer 1.0_ (version >= 1.4.4) for audio pipelines,
-* _Gstreamer plugins base 1.0_ for some utils like tags support.
+* _Gstreamer plugins base 1.0_ for some utils like tags support,
+* _Avahi gobject_ for Zeroconf and Avahi support (service publishing on network).
 
 ```sh
-sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
+sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libavahi-gobject-dev
 ```
 
 ## Build _Melo_ on your system
