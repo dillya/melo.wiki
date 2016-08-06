@@ -23,7 +23,7 @@ _Melo_ is designed upon several open source libraries which need to be installed
 * _Avahi gobject_ for Zeroconf and Avahi support (service publishing on network).
 
 ```sh
-sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libavahi-gobject-dev
+sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libavahi-gobject-dev libssl-dev
 ```
 
 ## Build _Melo_ on your system
