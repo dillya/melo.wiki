@@ -10,13 +10,13 @@ The current version available of MeloAirplay module supports:
 * All metadatas (volume, progression, media tags and cover art),
 * Packet retransmission (in UDP mode) for robust and better playback,
 * UDP transport mode,
+* Deprecated TCP transport mode for old client (like Pulseaudio),
 * Password protection,
 * Up to 5 users at the same time. 
 
 ## Work in progress
 
 Some features are still in progress and should be implemented soon:
-* TCP transport mode (for old pulseaudio RAOP mode),
 * Audio packets in PCM format,
 * Audio packets encoded with AAC and AAC-ELD,
 * Clock synchronization (for multiple mode),
