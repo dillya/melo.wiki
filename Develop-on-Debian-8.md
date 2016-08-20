@@ -24,7 +24,7 @@ _Melo_ is designed upon several open source libraries which need to be installed
 * _OpenSSL_ for RSA and AES encryption support (used for Airplay service).
 
 ```sh
-sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libavahi-gobject-dev libssl-dev
+sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libavahi-gobject-dev libssl-dev rygel-2.4-dev libgupnp-av-1.0-dev libgee-0.8-dev
 ```
 
 ## Build _Melo_ on your system
