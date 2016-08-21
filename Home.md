@@ -22,6 +22,7 @@ Melo comes with many features by default: _(Coming soon...)_
 * An enhanced library to manage all your local and remote files
 * Shoutcast and Icecast Webradio supported
 * Airtunes / Airplay supported
+* UPnP / DLNA supported
 
 These features can be increased through the integrated plugins manager.
 
