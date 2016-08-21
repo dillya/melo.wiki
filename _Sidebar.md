@@ -2,9 +2,10 @@
 * Documentation
  * Usage
  * Modules
-  * Files
-  * Radio
-  * [Airplay](Airplay)
+    * Files
+    * Radio
+    * [Airplay](Airplay)
+    * UPnP / DLNA
 * Development
  * [Develop on Debian 8](Develop on Debian 8)
  * [Developer](Developer)
