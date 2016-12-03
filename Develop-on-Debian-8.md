@@ -9,7 +9,7 @@ In order to compile _Melo_, some essential tools are needed like _git_, _gcc_, _
 To install the essential tools on Debian, use the following command:
 
 ```sh
-sudo apt-get install git build-essential automake pkg-config
+sudo apt-get install git build-essential automake pkg-config libtool
 ```
 
 ## Install dependencies
@@ -20,13 +20,14 @@ _Melo_ is designed upon several open source libraries which need to be installed
 * _JSON-glib_ (version >= 1.0.2) for JSON parser and generator (it used for JSON-RPC 2.0 support),
 * _Gstreamer 1.0_ (version >= 1.4.4) for audio pipelines,
 * _Gstreamer plugins base 1.0_ for some utils like tags support,
+* _SQLite 3_ for embedded data base support,
 * _Avahi gobject_ for Zeroconf and Avahi support (service publishing on network),
 * _OpenSSL_ for RSA and AES encryption support (used for Airplay service),
 * _Rygel_ for UPnP / DLNA support (used for MediaRenderer),
 * _GUPnP_ and _Gee_ needed by _Rygel_.
 
 ```sh
-sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libavahi-gobject-dev libssl-dev rygel-2.4-dev libgupnp-av-1.0-dev libgee-0.8-dev
+sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libsqlite3-dev libavahi-gobject-dev libssl-dev rygel-2.4-dev libgupnp-av-1.0-dev libgee-0.8-dev
 ```
 
 ## Build _Melo_ on your system
