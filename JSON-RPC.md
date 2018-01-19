@@ -20,7 +20,8 @@ The following methods are available:
 * **.get_list**: to get a list of registered modules. An array of objects is returned, containing module ID and details (see module.get_info for more details),
 * **.get_info**: to get details of a module (name, description, ...),
 * **.get_browser_list**: to get a list of attached browsers to a module. An array of objects is returned, containing ID and details (see browser.get_info for more details), 
-* **.get_player_list**: to get a list of attached players to a module. An array of strings is returned, containing ID.
+* **.get_player_list**: to get a list of attached players to a module. An array of strings is returned, containing ID,
+* **.get_full_list**: to get a list of registered modules, with the respective attached browsers and players to each modules (see .get_list, .get_browser_list and .get_player_list for more details).
 
 ### Browser
 
@@ -28,10 +29,51 @@ Group name for _Browser_ is **browser.**, which means all methods will have the 
 The following methods are available:
 * **.get_info**:
 * **.get_list**:
+* **.search**:
+* **.search_hint**:
+* **.get_tags**:
+* **.play**:
+* **.add**:
 * **.remove**:
 
 ### Player
 
 Group name for _Player_ is **player.**, which means all methods will have the following format: **player.**_METHOD_.
 The following methods are available:
+* **.get_list**:
+* **.get_info**:
+* **.set_state**:
+* **.set_pos**:
+* **.set_volume**:
+* **.set_mute**:
 * **.get_status**:
+* **.prev**:
+* **.next**:
+
+### Playlist
+
+Group name for _Playlist_ is **playlist.**, which means all methods will have the following format: **playlist.**_METHOD_.
+The following methods are available:
+* **.get_list**:
+* **.get_tags**:
+* **.play**:
+* **.sort**:
+* **.move**:
+* **.move_to**:
+* **.remove**:
+* **.empty**:
+
+### Config
+
+Group name for _Config_ is **config.**, which means all methods will have the following format: **config.**_METHOD_.
+The following methods are available:
+* **.get**:
+* **.set**:
+
+### Sink
+
+Group name for _Sink_ is **sink.**, which means all methods will have the following format: **sink.**_METHOD_.
+The following methods are available:
+* **.get_list**:
+* **.get**:
+* **.set**:
