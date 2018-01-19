@@ -7,6 +7,6 @@
     * [Airplay](Airplay)
     * UPnP / DLNA
 * Development
- * [Develop on Debian 8](Develop on Debian 8)
+ * [Develop on Debian Stretch](Develop on Debian Stretch)
  * [Developer](Developer)
  * [JSON RPC](JSON RPC)
