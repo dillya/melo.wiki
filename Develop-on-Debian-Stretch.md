@@ -1,7 +1,7 @@
-# Develop on Debian 8 (Jessie)
+# Develop on Debian Stretch (Debian 9)
 
 Debian is a good candidate to get a working and stable environment to compile and develop on _Melo_.
-We recommend to use the latest stable version of Debian which is currently _Jessie_.
+We recommend to use the latest stable version of Debian which is currently _Stretch_.
 
 ## Install essential build tools
 
@@ -18,7 +18,7 @@ _Melo_ is designed upon several open source libraries which need to be installed
 * _GLib 2.0_ (version >= 2.40) for Object system and many utils,
 * _LibSoup 2.4_ for HTTP server and client support,
 * _JSON-glib_ (version >= 1.0.2) for JSON parser and generator (it used for JSON-RPC 2.0 support),
-* _Gstreamer 1.0_ (version >= 1.4.4) for audio pipelines,
+* _Gstreamer 1.0_ (version >= 1.8.3) for audio pipelines,
 * _Gstreamer plugins base 1.0_ for some utils like tags support,
 * _SQLite 3_ for embedded data base support,
 * _Avahi gobject_ for Zeroconf and Avahi support (service publishing on network),
@@ -27,7 +27,7 @@ _Melo_ is designed upon several open source libraries which need to be installed
 * _GUPnP_ and _Gee_ needed by _Rygel_.
 
 ```sh
-sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libsqlite3-dev libavahi-gobject-dev libssl-dev rygel-2.4-dev libgupnp-av-1.0-dev libgee-0.8-dev
+sudo apt-get install libglib2.0-dev libsoup2.4-dev libjson-glib-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libsqlite3-dev libavahi-gobject-dev libssl-dev rygel-2.6-dev libgupnp-av-1.0-dev libgee-0.8-dev
 ```
 
 ## Build _Melo_ on your system
