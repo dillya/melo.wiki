@@ -5,11 +5,11 @@ We recommend to use the latest stable version of Debian which is currently _Stre
 
 ## Install essential build tools
 
-In order to compile _Melo_, some essential tools are needed like _git_, _gcc_, _autotools_ and _pkg-config_.
+In order to compile _Melo_, some essential tools are needed like _git_, _gcc_, _autotools_, and _pkg-config_.
 To install the essential tools on Debian, use the following command:
 
 ```sh
-sudo apt-get install git build-essential automake pkg-config libtool
+sudo apt-get install git build-essential automake pkg-config libtool gtk-doc-tools
 ```
 
 ## Install dependencies
